@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="[2472053] - [Teofilus Juan Puapadang]">
+    <title>Changer - 2472053</title>
+    <link rel="stylesheet" href="Tugas3.css">
+</head>
+
+<body>
+    <header>
+        <h2>Format Changer</h2>
+    </header>
+    <div class="content">
+        <div class="box-container">
+            <div class="box" id="kotak1">
+                <h3 id="teksKotak1">Kotak 1</h3>
+                <input type="text" id="inputKotak1" placeholder="Ketik sesuatu...">
+                <button onclick="ubahTeks(1)">Ganti</button>
+            </div>
+            <div class="box" id="kotak2">
+                <h3 id="teksKotak2">Kotak 2</h3>
+                <input type="text" id="inputKotak2" placeholder="Ketik sesuatu...">
+                <button onclick="ubahTeks(2)">Ganti</button>
+            </div>
+            <div class="box" id="kotak3">
+                <h3 id="teksKotak3">Kotak 3</h3>
+                <input type="text" id="inputKotak3" placeholder="Ketik sesuatu...">
+                <button onclick="ubahTeks(3)">Ganti</button>
+            </div>
+        </div>
+        <div class="config-panel">
+            <h3>Konfigurasi Warna</h3>
+            <div class="config-grid">
+                <div class="config-item">
+                    <label>Warna Latar Kotak 1:</label><br>
+                    <select id="bgKotak1">
+                        <option value="white">Putih</option>
+                        <option value="red">Merah</option>
+                        <option value="blue">Biru</option>
+                        <option value="green">Hijau</option>
+                        <option value="yellow">Kuning</option>
+                    </select>
+                </div>
+                <div class="config-item">
+                    <label>Warna Tulisan Kotak 2:</label><br>
+                    <select id="txtKotak2">
+                        <option value="black">Hitam</option>
+                        <option value="red">Merah</option>
+                        <option value="blue">Biru</option>
+                        <option value="green">Hijau</option>
+                        <option value="yellow">Kuning</option>
+                        <option value="white">Putih</option>
+                    </select>
+                </div>
+                <div class="config-item">
+                    <label>Latar Kotak 3:</label><br>
+                    <select id="bgKotak3">
+                        <option value="white">Putih</option>
+                        <option value="red">Merah</option>
+                        <option value="blue">Biru</option>
+                        <option value="green">Hijau</option>
+                        <option value="yellow">Kuning</option>
+                    </select>
+                </div>
+                <div class="config-item">
+                    <label>Tulisan Kotak 3:</label><br>
+                    <select id="txtKotak3">
+                        <option value="black">Hitam</option>
+                        <option value="red">Merah</option>
+                        <option value="blue">Biru</option>
+                        <option value="green">Hijau</option>
+                        <option value="yellow">Kuning</option>
+                        <option value="white">Putih</option>
+                    </select>
+                </div>
+            </div>
+            <button onclick="terapkanWarna()" class="btn-apply">Terapkan Warna</button>
+            <p id="pesanSukses"></p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 2472053 - Teofilus Juan Puapadang. All rights reserved.</p>
+    </footer>
+    <script src="Tugas3.js"></script>
+</body>
+
+</html>

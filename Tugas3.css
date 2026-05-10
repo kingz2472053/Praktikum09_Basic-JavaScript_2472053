@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+header {
+    background-color: #f1f1f1;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.box-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.box {
+    border: 1px solid #333;
+    padding: 30px 20px;
+    width: 30%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.box input {
+    width: 70%;
+    padding: 5px;
+    margin-right: 5px;
+}
+
+.config-panel {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 30px;
+    width: 70%;
+    margin: 0 auto;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+onfig-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.config-item select {
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.btn-apply {
+    padding: 10px 20px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.btn-apply:hover {
+    background-color: #ddd;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 15px 0;
+    font-size: 14px;
+    color: #555;
+}
